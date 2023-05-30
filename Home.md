@@ -1,4 +1,4 @@
-# 2023 Releases 
+# Coding Standards 2023 Release Schedule
 
 | Proposed Release Date | Released Version | Status |
 |-----------------------|------------------|--------|
