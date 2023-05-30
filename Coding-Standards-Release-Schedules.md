@@ -1,4 +1,4 @@
-# CodeQL Coding Standards Release Schedule (2023)
+# 2023 Releases 
 
 | Proposed Release Date | Released Version | Status |
 |-----------------------|------------------|--------|
