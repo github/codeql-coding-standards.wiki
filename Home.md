@@ -5,7 +5,7 @@
 | 5/30/2023             | 2.19.0           | Released |
 | 6/6/2023              | NA               | Skipped   |
 | 6/20/2023             | NA               | Skipped    |
-| 7/6/2023              | TBD              | TBD    |
+| 7/6/2023              | TBD              | Skipped |
 | 7/19/2023             | TBD              | TBD    |
 | 8/2/2023              | TBD              | TBD    |
 | 8/16/2023             | TBD              | TBD    |
