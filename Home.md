@@ -2,7 +2,7 @@
 
 | Proposed Release Date | Released Version | Status |
 |-----------------------|------------------|--------|
-| 5/30/2023             | 2.19.0           | Released |
+| 5/30/2023             | v2.19.0           | Released |
 | 6/6/2023              | NA               | Skipped   |
 | 6/20/2023             | NA               | Skipped    |
 | 7/6/2023              | TBD              | Skipped |
